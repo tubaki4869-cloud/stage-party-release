@@ -1,5 +1,5 @@
-# StageParty
+# Trick Parade
 
-StageParty のテスト版の配布用です。
+Trick Parade の配布用リポジトリです。
 
-[Releases](https://github.com/tubaki4869-cloud/stage-party-release/releases/latest) から `StageParty-win-Setup.exe` を入れて起動すると、以後は起動のたびに自動で更新されます。
+[Releases](https://github.com/tubaki4869-cloud/stage-party-release/releases/latest) から `TrickParade-Launcher-Setup.exe` をダウンロードして実行してください。
